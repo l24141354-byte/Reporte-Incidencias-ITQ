@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ReporteIncidenciasITQ" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Color Primario: Azul Eléctrico -->
+        <item name="colorPrimary">@color/electric_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/electric_blue_container</item>
+        <item name="colorOnPrimaryContainer">@color/electric_blue_dark</item>
+    </style>
+
+    <style name="Theme.ReporteIncidenciasITQ" parent="Base.Theme.ReporteIncidenciasITQ" />
+</resources>

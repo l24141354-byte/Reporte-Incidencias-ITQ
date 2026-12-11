@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Azul Eléctrico (Primary Theme Colors) -->
+    <color name="electric_blue">#0066FF</color>
+    <color name="electric_blue_dark">#0044CC</color>
+    <color name="electric_blue_light">#80B3FF</color>
+    <color name="electric_blue_container">#E6F0FF</color>
+
+    <!-- Color Salmón (FAB / Botón de agregar incidencia) -->
+    <color name="salmon">#FA8072</color>
+    <color name="salmon_dark">#E06657</color>
+</resources>

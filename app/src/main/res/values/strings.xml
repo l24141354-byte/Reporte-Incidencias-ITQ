@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Reporte Incidencias ITQ</string>
+    <string name="fixitq_campus">FixITQ - Campus</string>
+    <string name="cerrar_sesion">Cerrar Sesión</string>
+    <string name="cargando_usuario">Cargando usuario…</string>
+    <string name="default_email">correo@itq.edu.mx</string>
+    <string name="rol_alumno">Rol: Alumno</string>
+    <string name="ver_en_mapa_gps">Ver en Mapa GPS</string>
+    <string name="filter_all">Todas</string>
+    <string name="filter_pendientes">Pendientes</string>
+    <string name="filter_en_proceso">En Proceso</string>
+    <string name="filter_resueltas">Resueltas</string>
+    <string name="no_incidencias_reportadas">No hay incidencias reportadas</string>
+    <string name="reportar_incidencia">Reportar Incidencia</string>
+    <string name="desc_modo_oscuro">Modo oscuro o claro</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "710472825949",
+    "project_id": "repote-incidencias-itq",
+    "storage_bucket": "repote-incidencias-itq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710472825949:android:95e2cd8ab48826c7a8a1b4",
+        "android_client_info": {
+          "package_name": "com.example.reporteincidenciasitq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiSwe86cD0n1HWgJCMkL24ueJwMdosN7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
